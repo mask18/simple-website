@@ -1,2 +1,50 @@
+body {
+    background-color: aqua;
+}
 
+
+h1 {
+    background-color:blue;
+    color: aqua;
+    margin-bottom: 10px;
+    margin-top: 30px;
+    margin-right: 600px;
+    margin-left: 10px;
+}
+
+h2 {
+    background-color: aqua;
+    color: brown;
+}
+
+p {
+    background-color: aquamarine;
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-top: 30px;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+ol {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+img {
+    width: 400px;
+    max-width: 500rem;
+}
+
+.rights-reserved {
+    background-color: black;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2ch;
+    font-weight: bold;
+}
 
